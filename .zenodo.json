@@ -1,0 +1,11 @@
+{
+  "upload_type": "dataset",
+  "title": "A new lower bound for the Zarankiewicz number z(22,24;3,3)",
+  "description": "This repository contains a 22×24 matrix of 0s and 1s with 221 ones and no 3×3 all-ones submatrix. It shows that z(22,24;3,3) ≥ 221, improving the previous lower bound of 220. The best known upper bound is 224.",
+  "creators": [{"name": "Le, Son", "affiliation": "University of California, Santa Cruz"}],
+  "keywords": ["Zarankiewicz problem", "extremal graph theory", "K3,3-free", "combinatorics"],
+  "license": "mit",
+  "version": "1.0.0",
+  "access_right": "open",
+  "related_identifiers": [{"identifier": "https://github.com/jasondavies/zarankiewicz-numbers", "relation": "references"}]
+}
