@@ -1,5 +1,7 @@
 # A new lower bound: z(22,24;3,3) ≥ 221
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25431369.svg)](https://doi.org/10.5281/zenodo.25431369)
+
 This repository contains a 22×24 matrix of 0s and 1s with 221 ones and no 3×3 all-ones submatrix. It shows that z(22,24;3,3) ≥ 221, improving the previous lower bound of 220. The best known upper bound is 224.
 
 ## Definition
@@ -78,7 +80,7 @@ Son Le, Undergraduate, University of California, Santa Cruz
 
 ## Citation
 
-Son Le (2026). *A new lower bound for the Zarankiewicz number z(22,24;3,3)* (version 1.0.0). DOI to be added.
+Son Le (2026). *A new lower bound for the Zarankiewicz number z(22,24;3,3)* (version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25431369
 
 ## License
 
