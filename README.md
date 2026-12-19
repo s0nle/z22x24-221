@@ -59,6 +59,15 @@ The new grid is not just a smaller or larger known grid:
 - Deleting any column leaves at most 213 ones, so it is not the known 22×23 grid with 216 ones plus a column.
 - Every row of the 23×24 grid has exactly 10 ones, so deleting a row from it gives only 220.
 
+## Method
+
+The grid came from a systematic search over 35 open cases of z(m,n;3,3), run on a laptop CPU with no GPU.
+
+- **Search:** simulated annealing, written in C. Most moves swap a 1 and a 0 in the same row or column, and the rest flip a single entry. Grids are scored by their number of ones minus a penalty for each all-ones 3×3 submatrix.
+- **Running time:** 8 workers per case, for about 13 minutes on most cases, including 22×24, and 30 minutes on seven others. On 22×24, 1 of the 8 workers reached 221.
+- **Checking:** every saved grid was checked by an exact checker in both orientations.
+- **Follow-up search for 222:** annealing again, plus exact repair (remove up to 3 ones and refill optimally) and SAT searches, both with imposed cyclic symmetry and over large windows of the grid. The SAT methods follow descriptions in [joaoamaro70/zarankiewicz](https://github.com/joaoamaro70/zarankiewicz).
+
 ## What is not claimed
 
 This is not an exact value: 222, 223 and 224 remain open. A longer follow-up search found no grid with 222 ones. It found only one grid with 221 ones, counting grids that differ only by the order of their rows and columns as the same.
