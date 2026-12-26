@@ -48,7 +48,9 @@ It needs only Python 3. It tests every set of three columns and every set of thr
 
 ## Prior bounds
 
-The previous bounds, 220 ≤ z(22,24;3,3) ≤ 224, are from Jason Davies, [zarankiewicz-numbers](https://github.com/jasondavies/zarankiewicz-numbers) (the README table and [z24-k33/README.md](https://github.com/jasondavies/zarankiewicz-numbers/blob/main/z24-k33/README.md)). The lower bound comes from deleting two rows of a cyclic 24×24 square with 240 ones. The upper bound is computer-assisted.
+The first grid with 220 ones that we know of is by B. Borsik, [Z22_24_3_3_220.txt](https://github.com/balazsborsik/Zarankiewicz/blob/main/output/K33/graphs/Z22_24_3_3_220.txt), published in November 2025. (Added on 26 December 2026; an earlier version of this page did not mention it.)
+
+The bounds 220 ≤ z(22,24;3,3) ≤ 224 are also given by Jason Davies, [zarankiewicz-numbers](https://github.com/jasondavies/zarankiewicz-numbers) (the README table and [z24-k33/README.md](https://github.com/jasondavies/zarankiewicz-numbers/blob/main/z24-k33/README.md)). His lower bound comes from deleting two rows of a cyclic 24×24 square with 240 ones. The upper bound is computer-assisted.
 
 The public sources were last checked on 19 December 2026. No earlier grid with 221 or more ones was found.
 
